@@ -38,11 +38,11 @@ Numbers below are from the benchmarks in each repo, not estimates.
 I write up the optimisation work in long form — the wrong turns included.
 
 <!-- BLOG-POST-LIST:START -->
+- [eBPF on Windows, Today](https://slow-is-smooth.io/blog/ebpf-on-windows-today/)
 - [One Binary, Three Platforms](https://slow-is-smooth.io/blog/one-binary-three-platforms/)
 - [The O&lpar;N log N&rpar; tree that lost to O&lpar;N²&rpar; at N = 1,000](https://slow-is-smooth.io/blog/the-octree-that-lost-to-naive/)
 - [The cheaper integrator that beat RK4 at orbit 3,188](https://slow-is-smooth.io/blog/the-cheaper-integrator-that-beat-rk4/)
 - [Behaviour as Data](https://slow-is-smooth.io/blog/behaviour-as-data/)
-- [One Struct, Many Functions](https://slow-is-smooth.io/blog/one-struct-many-functions/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
