@@ -38,11 +38,11 @@ Numbers below are from the benchmarks in each repo, not estimates.
 I write up the optimisation work in long form — the wrong turns included.
 
 <!-- BLOG-POST-LIST:START -->
+- [Footprints, Memory, and Other Platforms](https://slow-is-smooth.io/blog/footprints-memory-and-other-platforms/)
+- [CModule, Stalker, and the Cost of Watching](https://slow-is-smooth.io/blog/cmodule-stalker-and-the-cost-of-watching/)
+- [How Frida Gets Inside, and Patches the Entry](https://slow-is-smooth.io/blog/how-frida-gets-inside-and-patches-the-entry/)
+- [A JavaScript Engine Inside Your Process](https://slow-is-smooth.io/blog/a-javascript-engine-inside-your-process/)
 - [Bitwise identical across 24 goroutines, and why Amdahl still won](https://slow-is-smooth.io/blog/bitwise-identical-across-goroutines/)
-- [eBPF in 2026](https://slow-is-smooth.io/blog/ebpf-in-2026/)
-- [eBPF on Windows, Today](https://slow-is-smooth.io/blog/ebpf-on-windows-today/)
-- [One Binary, Three Platforms](https://slow-is-smooth.io/blog/one-binary-three-platforms/)
-- [The O&lpar;N log N&rpar; tree that lost to O&lpar;N²&rpar; at N = 1,000](https://slow-is-smooth.io/blog/the-octree-that-lost-to-naive/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
