@@ -41,8 +41,8 @@ I write up the optimisation work in long form — the wrong turns included.
 - [Footprints, Memory, and Other Platforms](https://slow-is-smooth.io/blog/footprints-memory-and-other-platforms/)
 - [Bitwise identical across 24 goroutines, and why Amdahl still won](https://slow-is-smooth.io/blog/bitwise-identical-across-goroutines/)
 - [eBPF in 2026](https://slow-is-smooth.io/blog/ebpf-in-2026/)
+- [The Day We Lost a Region](https://slow-is-smooth.io/blog/the-day-we-lost-a-region/)
 - [eBPF on Windows, Today](https://slow-is-smooth.io/blog/ebpf-on-windows-today/)
-- [One Binary, Three Platforms](https://slow-is-smooth.io/blog/one-binary-three-platforms/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
